@@ -1,2 +1,0 @@
-[console_scripts]
-llm-redteam = llm_redteam.cli:main
