@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-redteam"
+version = "0.1.0"
+description = "Systematic LLM alignment red-teaming toolkit"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.1",
+]
+
+[project.scripts]
+llm-redteam = "llm_redteam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["llm_redteam*"]
